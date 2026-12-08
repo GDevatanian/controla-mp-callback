@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Controlá · Mercado Pago</title>
+</head>
+<body style="font-family: sans-serif; text-align: center; padding: 48px 16px;">
+  <p>Volviendo a Controlá…</p>
+  <p><a id="volver" href="controla://mercadopago/callback">Si no se abre sola, tocá acá</a></p>
+  <script>
+    // Solo reenvía a la app la respuesta de Mercado Pago (code/state o error).
+    // No guarda ni envía nada a ningún otro lado.
+    var destino = "controla://mercadopago/callback" + window.location.search;
+    document.getElementById("volver").href = destino;
+    window.location.replace(destino);
+  </script>
+</body>
+</html>
